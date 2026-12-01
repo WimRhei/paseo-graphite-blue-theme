@@ -1,0 +1,15 @@
+{
+  "id": "graphite-blue-theme",
+  "name": "Graphite Blue",
+  "description": "A neutral graphite dark theme with blue accents for Paseo.",
+  "media": ["assets/appearance.png"],
+  "requirements": {
+    "paseo": ">=0.18.2"
+  },
+  "translations": {
+    "zh-CN": {
+      "name": "石墨蓝",
+      "description": "灰黑色界面与蓝色强调色的 Paseo 深色主题。"
+    }
+  }
+}

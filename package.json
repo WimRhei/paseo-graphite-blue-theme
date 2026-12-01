@@ -1,0 +1,21 @@
+{
+  "name": "paseo-graphite-blue-theme",
+  "version": "0.1.0",
+  "description": "A neutral graphite dark theme with blue accents for Paseo.",
+  "type": "module",
+  "license": "MIT",
+  "files": [
+    "index.client.ts",
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "OVERVIEW.*.md",
+    "assets/"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.18.2",
+    "typescript": "5.9.3"
+  }
+}
